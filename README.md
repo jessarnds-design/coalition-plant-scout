@@ -2,7 +2,7 @@
 
 **For:** Grace Church / Jess Arnds / Coalition of Christ-Exalting Churches  
 **Home base:** Grace Church of Napa Valley, Napa, CA  
-**Date:** first pass 2026-09-17 (PT); last synced 2026-11-14 (PT)
+**Date:** first pass 2026-09-17 (PT); last synced 2026-12-07 (PT)
 
 ## Deliverables
 
@@ -55,7 +55,7 @@ Map, gaps (South Lake Tahoe nearest recalculated to Colfax Baptist Church ~54.1 
 
 ## Executive snapshot
 
-- **Inventory size:** see `churches.json` meta.count (84 coverage pins from the Coalition My Map as of 2026-11-14, plus Windsor adjacent/explore).
+- **Inventory size:** see `churches.json` meta.count (95 coverage pins from the Coalition My Map as of 2026-12-07, plus Windsor adjacent/explore).
 - **Top gap:** **Davis** (send-a-pastor; Coalition-marked).
 - **Other high-need corridors:** Stockton / North San Joaquin; **Salinas** (Peninsula now covered by TMS-lane churches); Merced–Modesto; Marin (Novato); Davis–Woodland; mid-Peninsula (San Mateo).
 
@@ -104,3 +104,16 @@ Synced from the live Coalition My Map (Like-Minded + Church Plants + standalone 
 
 **Gaps:** San Mateo, Lodi, Tracy, and Modesto dropped (in-city or < 5 mi coverage). South Lake Tahoe nearest is now Grace Community Church Minden (~12.4 mi). Davis remains #1 because of the Coalition “Needs a Church Planter” pin.
 
+## Update 2026-12-07 (PT)
+
+Synced from the live Coalition My Map (Like-Minded + Church Plants + standalone Spanish). Inventory is **95 coverage pins** plus Windsor Christian Church (`adjacent_explore`).
+
+**Added (established):** Trinity Community Church Clovis; Henderson Avenue Bible Church (Porterville); Living Word Fellowship Porterville; Faith Baptist Church Visalia; Grace Bible Church Visalia; Abounding Grace Church Visalia; Faith Community Bible Church Winton (serves Atwater and Winton); Oakhurst Evangelical Free Church.
+
+**Added (plants in progress):** Redeemer Bible Church of Martinez (Tyler Dresdow; NorthCreek Church plant, launch March 28, 2027); Edify Church (Citrus Heights; John Gomez; Doxa-assisted replant, relaunched January 11, 2026); Redemption Bible Church Fresno (renewal joined by a team from Grace Church of the Valley, 2026).
+
+**Removed:** Lighthouse Bible Fellowship (Fremont) — no longer on the My Map.
+
+**Pastor update:** Potter Valley Bible Church is now Greg Stephenson (was Greg Pederson).
+
+Hartstone Bible Camp remains excluded. Attached Spanish ministries at Pleasant Hill, NorthCreek, and Hickman are not plotted as second pins. OpenStreetMap tiles; no Weak Presence category.
