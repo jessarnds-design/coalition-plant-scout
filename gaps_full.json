@@ -9,7 +9,7 @@
     "nearest_city": "Sacramento",
     "distance_miles": 10.7,
     "distance_to_napa_miles": 34.6,
-    "nearby_like_minded_40mi": 28,
+    "nearby_like_minded_40mi": 29,
     "opportunity_type": "A_send_pastor",
     "pop_score": 18,
     "distance_score": 22,
@@ -93,7 +93,7 @@
     "nearest_city": "Sacramento",
     "distance_miles": 15.5,
     "distance_to_napa_miles": 38.2,
-    "nearby_like_minded_40mi": 25,
+    "nearby_like_minded_40mi": 27,
     "opportunity_type": "A_send_pastor",
     "pop_score": 18,
     "distance_score": 10,
@@ -114,7 +114,7 @@
     "nearest_city": "Lodi",
     "distance_miles": 11.5,
     "distance_to_napa_miles": 61.3,
-    "nearby_like_minded_40mi": 14,
+    "nearby_like_minded_40mi": 13,
     "opportunity_type": "B_evangelism_first",
     "pop_score": 30,
     "distance_score": 6,
@@ -124,27 +124,6 @@
     "growth_index_0_10": 4,
     "notes": "Central Valley / larger city with sparse Coalition density; gospel opportunity + plant horizon.",
     "rank": 6
-  },
-  {
-    "area": "Yuba City",
-    "lat": 39.14,
-    "lon": -121.617,
-    "population_est": 70000,
-    "need_score": 51.0,
-    "nearest_church": "Iglesia Bíblica de Lincoln",
-    "nearest_city": "Lincoln",
-    "distance_miles": 24.6,
-    "distance_to_napa_miles": 67.7,
-    "nearby_like_minded_40mi": 13,
-    "opportunity_type": "B_evangelism_first",
-    "pop_score": 22,
-    "distance_score": 14,
-    "growth_score": 6.0,
-    "vacuum_score": 4,
-    "napa_score": 5,
-    "growth_index_0_10": 4,
-    "notes": "Central Valley / larger city with sparse Coalition density; gospel opportunity + plant horizon.",
-    "rank": 7
   },
   {
     "area": "King City",
@@ -165,28 +144,7 @@
     "napa_score": 2,
     "growth_index_0_10": 2,
     "notes": "Needs local intel on existing believers vs. greenfield evangelism.",
-    "rank": 8
-  },
-  {
-    "area": "Crescent City",
-    "lat": 41.756,
-    "lon": -124.202,
-    "population_est": 6500,
-    "need_score": 49.5,
-    "nearest_church": "Grace Baptist Church",
-    "nearest_city": "Eureka",
-    "distance_miles": 67.0,
-    "distance_to_napa_miles": 257.0,
-    "nearby_like_minded_40mi": 0,
-    "opportunity_type": "mixed_or_explore",
-    "pop_score": 6,
-    "distance_score": 25,
-    "growth_score": 1.5,
-    "vacuum_score": 15,
-    "napa_score": 2,
-    "growth_index_0_10": 1,
-    "notes": "Needs local intel on existing believers vs. greenfield evangelism.",
-    "rank": 9
+    "rank": 7
   },
   {
     "area": "Los Banos",
@@ -207,7 +165,7 @@
     "napa_score": 2,
     "growth_index_0_10": 5,
     "notes": "Needs local intel on existing believers vs. greenfield evangelism. Nearest now Patterson Bible Church plant (~33 mi; was Hollister ~34). Corridor covered by in-progress plant.",
-    "rank": 10
+    "rank": 8
   },
   {
     "area": "Salinas",
@@ -228,7 +186,7 @@
     "napa_score": 2,
     "growth_index_0_10": 4,
     "notes": "Central Valley / larger city with sparse Coalition density; gospel opportunity + plant horizon. Nearest retargeted to Grace Church Monterey Bay (Seaside) ~10.7 mi (was Hollister ~18.4); +2 TMS-lane Peninsula churches 2026-09-17.",
-    "rank": 11
+    "rank": 9
   },
   {
     "area": "Merced",
@@ -249,7 +207,7 @@
     "napa_score": 2,
     "growth_index_0_10": 5,
     "notes": "Large population with weak like-minded coverage; expect evangelism and long-horizon plant.",
-    "rank": 12
+    "rank": 10
   },
   {
     "area": "Sonora",
@@ -270,7 +228,7 @@
     "napa_score": 2,
     "growth_index_0_10": 2,
     "notes": "Needs local intel on existing believers vs. greenfield evangelism.",
-    "rank": 13
+    "rank": 11
   },
   {
     "area": "San Rafael",
@@ -291,7 +249,7 @@
     "napa_score": 12,
     "growth_index_0_10": 3,
     "notes": "Needs local intel on existing believers vs. greenfield evangelism.",
-    "rank": 14
+    "rank": 12
   },
   {
     "area": "Lakeport",
@@ -312,7 +270,7 @@
     "napa_score": 9,
     "growth_index_0_10": 2,
     "notes": "Needs local intel on existing believers vs. greenfield evangelism.",
-    "rank": 15
+    "rank": 13
   },
   {
     "area": "South Lake Tahoe",
@@ -333,7 +291,7 @@
     "napa_score": 2,
     "growth_index_0_10": 3,
     "notes": "~21k tourist/resident mix. ~54 mi to Colfax Baptist Church (Colfax). Sierra recreation gap; seasonal + year-round gospel need. Updated 2026-09-17 after Grizzly Flats removal (was ~36 mi).",
-    "rank": 16
+    "rank": 14
   },
   {
     "area": "Watsonville",
@@ -354,7 +312,7 @@
     "napa_score": 2,
     "growth_index_0_10": 3,
     "notes": "Needs local intel on existing believers vs. greenfield evangelism.",
-    "rank": 17
+    "rank": 15
   },
   {
     "area": "Fort Bragg",
@@ -375,7 +333,7 @@
     "napa_score": 2,
     "growth_index_0_10": 1,
     "notes": "Needs local intel on existing believers vs. greenfield evangelism.",
-    "rank": 18
+    "rank": 16
   },
   {
     "area": "Half Moon Bay",
@@ -396,6 +354,27 @@
     "napa_score": 9,
     "growth_index_0_10": 3,
     "notes": "Needs local intel on existing believers vs. greenfield evangelism.",
-    "rank": 19
+    "rank": 17
+  },
+  {
+    "area": "Crescent City",
+    "lat": 41.756,
+    "lon": -124.202,
+    "population_est": 6500,
+    "need_score": 27.5,
+    "nearest_church": "Fort Dick Bible Church",
+    "nearest_city": "Crescent City",
+    "distance_miles": 8.1,
+    "distance_to_napa_miles": 257.0,
+    "nearby_like_minded_40mi": 1,
+    "opportunity_type": "mixed_or_explore",
+    "pop_score": 6,
+    "distance_score": 6,
+    "growth_score": 1.5,
+    "vacuum_score": 12,
+    "napa_score": 2,
+    "growth_index_0_10": 1,
+    "notes": "Needs local intel on existing believers vs. greenfield evangelism.",
+    "rank": 18
   }
 ]

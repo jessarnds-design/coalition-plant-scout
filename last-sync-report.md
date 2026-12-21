@@ -1,20 +1,12 @@
-# Plant scout sync report — 2026-12-07 PT
+# Plant scout sync report — 2026-12-21 PT
 
-## Added (11)
-- Abounding Grace Church Visalia — Visalia (established) 36.3123111,-119.2743898
-- Edify Church — Citrus Heights (plant_in_progress) 38.700975,-121.2823095
-- Faith Baptist Church Visalia — Visalia (established) 36.3124614,-119.3335201
-- Faith Community Bible Church Winton — Winton (established) 37.3734204,-120.6129156
-- Grace Bible Church Visalia — Visalia (established) 36.3300077,-119.3057748
-- Henderson Avenue Bible Church — Porterville (established) 36.0804072,-119.0604694
-- Living Word Fellowship Porterville — Porterville (established) 36.0915989,-119.0424777
-- Oakhurst Evangelical Free Church — Oakhurst (established) 37.330142,-119.627582
-- Redeemer Bible Church of Martinez — Martinez (plant_in_progress) 37.9719175,-122.1073543
-- Redemption Bible Church Fresno — Fresno (plant_in_progress) 36.8449721,-119.7655025
-- Trinity Community Church Clovis — Clovis (established) 36.91286,-119.7266236
+## Added (3)
+- Cooper Avenue Baptist Church — Yuba City (established) 39.1370143,-121.624279
+- Foothill Bible Church — Lincoln (established) 38.8850012,-121.2961671
+- Fort Dick Bible Church — Crescent City (established) 41.8662242,-124.149803
 
-## Removed (1)
-- Lighthouse Bible Fellowship — Fremont (established) 37.5686354,-121.9702431
+## Removed (0)
+- (none)
 
 ## Renamed (0)
 - (none)
@@ -25,14 +17,27 @@
 ## Status changes (0)
 - (none)
 
+## Already on the live heat map
+- Cow Creek Community Church — Palo Cedro (established). Present on the live page before this sync; local working copy was missing it. City and region kept.
+
 ## Pastor updates
-- Potter Valley Bible Church (Potter Valley): “Greg Pederson” → “Greg Stephenson”
+- Calvary Community Church Knightsen (Knightsen): “Dr. Josh Kornoff” → “Josh Kornoff”
+- Faith Baptist Church Visalia (Visalia): “Eric Noorthoek. Sundays: Sunday School 9:30 a.m., morning worship 10:30 a.m., evening service 6:00 p.m” → “Eric Noorthoek”
+- Faith Community Bible Church Winton (Winton): “Brian Payne. Serving Atwater and Winton. Sundays: 10:45 a.m” → “Brian Payne”
+- Grace Bible Church Visalia (Visalia): “Josiah Busenitz. Sundays: 10:30 a.m” → “Josiah Busenitz”
+- Grace Church of the Bay Area (San Mateo): “Dr. Roger Chen” → “Roger Chen”
+- Henderson Avenue Bible Church (Porterville): “Robert Srisam-ang. Sundays: Equipping Hour 9:00 a.m., worship 10:30 a.m” → “Robert Srisam-ang”
+- Living Word Fellowship Porterville (Porterville): “Ken Rollans. Sundays: Sunday School 9:30 a.m., service 10:30 a.m” → “Ken Rollans”
+- Oakhurst Evangelical Free Church (Oakhurst): “Steven Riley. Sundays: Sunday School 8:45 a.m., morning service 10:00 a.m” → “Steven Riley”
+- Trinity Community Church Clovis (Clovis): “Andrei Sava (lead); Dr. Samuel Musgrave (teaching). Sundays: 8:00, 9:30, and 11:00 a.m” → “Andrei Sava (lead); Dr. Samuel Musgrave (teaching)”
 
 ## Gaps now covered (< 5.0 mi, dropped from ranked list)
-- (none)
+- Yuba City: nearest Cooper Avenue Baptist Church (Yuba City), 0.4 mi
 
 ## Skipped KML pins
 - Hartstone Bible Camp [Like-Minded Churches]: Camp, not a church.
 - Grace Bible Church Pleasant Hill – Servicio en Español [Spanish Churches]: Attached Spanish ministry of Grace Bible Church of Pleasant Hill; would double-count coverage. (merged into Grace Bible Church of Pleasant Hill)
 - NorthCreek – Comunidad Bíblica Hispana [Spanish Churches]: Attached Spanish ministry of NorthCreek Church; would double-count coverage. (merged into NorthCreek Church)
 - Hickman Community Church – Servicio en Español [Spanish Churches]: Attached Spanish ministry of Hickman Community Church; would double-count coverage. (merged into Hickman Community Church)
+
+Inventory: 99 pins (98 coverage, 10 plants, 1 adjacent).

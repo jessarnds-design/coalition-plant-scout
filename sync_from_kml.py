@@ -54,6 +54,10 @@ URL_RE = re.compile(r"https?://[^\s<>\"']+")
 # appears more than once on a layer (within ~5 mi of the hint).
 # Add a new row when a brand-new church is pinned on the My Map.
 PIN_META = [
+    dict(layer="Like-Minded Churches", pin="Cow Creek Community Church", city="Palo Cedro", website="https://www.cowcreekchurch.com", region="Far North", pastor="Jeremy Twombley"),
+    dict(layer="Like-Minded Churches", pin="Fort Dick Bible Church", city="Crescent City", website="https://www.fortdickbible.org/", region="North Coast", pastor="Levi Gill"),
+    dict(layer="Like-Minded Churches", pin="Foothill Bible Church", city="Lincoln", website="https://www.foothillbiblelincoln.org/", region="Sacramento & Foothills", pastor="Verne Nakasone"),
+    dict(layer="Like-Minded Churches", pin="Cooper Avenue Baptist Church", city="Yuba City", website="https://www.cabchome.org", region="Sacramento & Foothills", pastor="Bob Comarsh"),
     # Like-Minded
     dict(layer="Like-Minded Churches", pin="Gold Country Baptist Church", city="Shingle Springs", website="https://gcb.church", region="Sacramento & Foothills", pastor="Phil Layton"),
     dict(layer="Like-Minded Churches", pin="River City Grace Community Church", city="Sacramento", website="https://rivercitygrace.org", region="Sacramento & Foothills", pastor="Greg Stoever"),
@@ -92,7 +96,7 @@ PIN_META = [
     dict(layer="Like-Minded Churches", pin="Grace Community Church", city="Minden", state="NV", website="https://www.gracenevada.com", region="Sierra / Tahoe", display="Grace Community Church Minden", pastor="Brian Borgman"),
     dict(layer="Like-Minded Churches", pin="Grace Bible Church of Hollister", city="Hollister", website="https://www.gracehollister.org", region="Central Coast / Monterey Bay", pastor="Michael Burchfield"),
     dict(layer="Like-Minded Churches", pin="Lighthouse Bible Church, San Jose", city="Sunnyvale", website="https://www.lbcsj.com", region="San Francisco / Peninsula / South Bay", display="Lighthouse Bible Church San Jose / Cupertino", pastor="Mark Chin"),
-    dict(layer="Like-Minded Churches", pin="Crossroads Grace Community Church", city="Manteca", website="https://crossroadsgrace.org", region="Central Valley", display="Crossroads Grace Community Church Manteca", pastor="Brian Hunt"),
+    dict(layer="Like-Minded Churches", pin="Crossroads Grace Community Church", city="Manteca", website="https://crossroadsgrace.org", region="Central Valley", display="Crossroads Grace Community Church Manteca", pastor="Brian Hunt", skip=True, skip_reason="Not a fit for the Coalition (Jess, Dec 15, 2026); removed from Coalition lists."),
     dict(layer="Like-Minded Churches", pin="Newark Community Church", city="Newark", website="https://newarkcommunitychurch.org", region="East Bay", pastor="Pius Abeshi"),
     dict(layer="Like-Minded Churches", pin="Evangel Bible Church of Berkeley", city="Berkeley", website="https://www.ebcb.org", region="East Bay", pastor="John Shim"),
     dict(layer="Like-Minded Churches", pin="Higher Ground Church", city="Oakland", website="https://www.highergroundchurch.org", region="East Bay", display="Higher Ground Church Oakland", pastor="Billie Dempsey"),

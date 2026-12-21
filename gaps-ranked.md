@@ -1,8 +1,8 @@
 # Ranked church-planting gap areas — Northern California
 
 **Home base:** Grace Church of Napa Valley (Napa, CA)  
-**Generated:** 2026-12-07 (PT)  
-**Like-minded set:** Coalition My Map (Like-Minded + Church Plants + standalone Spanish congregations); 95 coverage pins. See `churches.json`.  
+**Generated:** 2026-12-21 (PT)  
+**Like-minded set:** Coalition My Map (Like-Minded + Church Plants + standalone Spanish congregations); 98 coverage pins. See `churches.json`.  
 **Gap radius:** ~18 miles primary; large cities (≥50k) flagged from ~12+ miles if no in-city church. Gaps with a like-minded church within 5 miles are dropped (except Davis, which stays as the Coalition “Needs a Church Planter” pin).
 
 ## Scoring method (transparent)
@@ -35,7 +35,7 @@
 
 - **Population (est.):** 67,000
 - **Nearest like-minded:** Chinese Grace Bible Church Sacramento (Sacramento), 10.7 mi
-- **Like-minded within 40 mi:** 28
+- **Like-minded within 40 mi:** 29
 - **Distance to Napa:** 34.6 mi
 - **Opportunity type:** A_send_pastor
 - **Score parts:** pop 18 + distance 22 + growth 7.5 + vacuum 4 + Napa 12
@@ -55,7 +55,7 @@
 
 - **Population (est.):** 61,000
 - **Nearest like-minded:** The Cornerstone Bible Church Sacramento (Sacramento), 15.5 mi
-- **Like-minded within 40 mi:** 25
+- **Like-minded within 40 mi:** 27
 - **Distance to Napa:** 38.2 mi
 - **Opportunity type:** A_send_pastor
 - **Score parts:** pop 18 + distance 10 + growth 7.5 + vacuum 4 + Napa 12
@@ -65,33 +65,13 @@
 
 - **Population (est.):** 320,000
 - **Nearest like-minded:** Iglesia del Pueblo de Dios Lodi (Lodi), 11.5 mi
-- **Like-minded within 40 mi:** 14
+- **Like-minded within 40 mi:** 13
 - **Distance to Napa:** 61.3 mi
 - **Opportunity type:** B_evangelism_first
 - **Score parts:** pop 30 + distance 6 + growth 6.0 + vacuum 4 + Napa 5
 - **Notes:** Central Valley / larger city with sparse Coalition density; gospel opportunity + plant horizon.
 
-### 5. Yuba City — need_score **51.0**
-
-- **Population (est.):** 70,000
-- **Nearest like-minded:** Iglesia Bíblica de Lincoln (Lincoln), 24.6 mi
-- **Like-minded within 40 mi:** 13
-- **Distance to Napa:** 67.7 mi
-- **Opportunity type:** B_evangelism_first
-- **Score parts:** pop 22 + distance 14 + growth 6.0 + vacuum 4 + Napa 5
-- **Notes:** Central Valley / larger city with sparse Coalition density; gospel opportunity + plant horizon.
-
-### 6. Crescent City — need_score **49.5**
-
-- **Population (est.):** 6,500
-- **Nearest like-minded:** Grace Baptist Church (Eureka), 67.0 mi
-- **Like-minded within 40 mi:** 0
-- **Distance to Napa:** 257.0 mi
-- **Opportunity type:** mixed_or_explore
-- **Score parts:** pop 6 + distance 25 + growth 1.5 + vacuum 15 + Napa 2
-- **Notes:** Needs local intel on existing believers vs. greenfield evangelism.
-
-### 7. Los Banos — need_score **49.5**
+### 5. Los Banos — need_score **49.5**
 
 - **Population (est.):** 47,000
 - **Nearest like-minded:** Faith Community Bible Church Winton (Winton), 25.4 mi
@@ -101,7 +81,7 @@
 - **Score parts:** pop 14 + distance 18 + growth 7.5 + vacuum 8 + Napa 2
 - **Notes:** Needs local intel on existing believers vs. greenfield evangelism. Nearest now Patterson Bible Church plant (~33 mi).
 
-### 8. Salinas — need_score **48.0**
+### 6. Salinas — need_score **48.0**
 
 - **Population (est.):** 160,000
 - **Nearest like-minded:** Grace Church Monterey Bay (Seaside), 10.8 mi
@@ -111,7 +91,7 @@
 - **Score parts:** pop 26 + distance 6 + growth 6.0 + vacuum 8 + Napa 2
 - **Notes:** Central Valley / larger city with sparse Coalition density; gospel opportunity + plant horizon. Nearest retargeted to Grace Church Monterey Bay (Seaside) ~10.7 mi (was Hollister ~18.4); +2 TMS-lane Peninsula churches 2026-09-17.
 
-### 9. Merced — need_score **45.5**
+### 7. Merced — need_score **45.5**
 
 - **Population (est.):** 90,000
 - **Nearest like-minded:** Faith Community Bible Church Winton (Winton), 8.7 mi
@@ -121,7 +101,7 @@
 - **Score parts:** pop 22 + distance 6 + growth 7.5 + vacuum 8 + Napa 2
 - **Notes:** Large population with weak like-minded coverage; expect evangelism and long-horizon plant.
 
-### 10. South Lake Tahoe — need_score **34.5**
+### 8. South Lake Tahoe — need_score **34.5**
 
 - **Population (est.):** 21,000
 - **Nearest like-minded:** Grace Community Church Minden (Minden), 12.4 mi
@@ -130,3 +110,13 @@
 - **Opportunity type:** mixed_or_explore
 - **Score parts:** pop 10 + distance 6 + growth 4.5 + vacuum 12 + Napa 2
 - **Notes:** ~21k tourist/resident mix. ~54 mi to Colfax Baptist Church (Colfax). Sierra recreation gap; seasonal + year-round gospel need. Updated 2026-09-17 after Grizzly Flats removal (was ~36 mi).
+
+### 9. Crescent City — need_score **27.5**
+
+- **Population (est.):** 6,500
+- **Nearest like-minded:** Fort Dick Bible Church (Crescent City), 8.1 mi
+- **Like-minded within 40 mi:** 1
+- **Distance to Napa:** 257.0 mi
+- **Opportunity type:** mixed_or_explore
+- **Score parts:** pop 6 + distance 6 + growth 1.5 + vacuum 12 + Napa 2
+- **Notes:** Needs local intel on existing believers vs. greenfield evangelism.
