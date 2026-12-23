@@ -58,6 +58,7 @@ PIN_META = [
     dict(layer="Like-Minded Churches", pin="Fort Dick Bible Church", city="Crescent City", website="https://www.fortdickbible.org/", region="North Coast", pastor="Levi Gill"),
     dict(layer="Like-Minded Churches", pin="Foothill Bible Church", city="Lincoln", website="https://www.foothillbiblelincoln.org/", region="Sacramento & Foothills", pastor="Verne Nakasone"),
     dict(layer="Like-Minded Churches", pin="Cooper Avenue Baptist Church", city="Yuba City", website="https://www.cabchome.org", region="Sacramento & Foothills", pastor="Bob Comarsh"),
+    dict(layer="Like-Minded Churches", pin="West Hills Community Church", city="Morgan Hill", website="https://westhills.org", region="San Francisco / Peninsula / South Bay", pastor="Jason Trapp"),
     # Like-Minded
     dict(layer="Like-Minded Churches", pin="Gold Country Baptist Church", city="Shingle Springs", website="https://gcb.church", region="Sacramento & Foothills", pastor="Phil Layton"),
     dict(layer="Like-Minded Churches", pin="River City Grace Community Church", city="Sacramento", website="https://rivercitygrace.org", region="Sacramento & Foothills", pastor="Greg Stoever"),

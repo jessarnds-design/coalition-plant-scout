@@ -1,8 +1,8 @@
 # Ranked church-planting gap areas — Northern California
 
 **Home base:** Grace Church of Napa Valley (Napa, CA)  
-**Generated:** 2026-12-21 (PT)  
-**Like-minded set:** Coalition My Map (Like-Minded + Church Plants + standalone Spanish congregations); 98 coverage pins. See `churches.json`.  
+**Generated:** 2026-12-23 (PT)  
+**Like-minded set:** Coalition My Map (Like-Minded + Church Plants + standalone Spanish congregations); 99 coverage pins. See `churches.json`.  
 **Gap radius:** ~18 miles primary; large cities (≥50k) flagged from ~12+ miles if no in-city church. Gaps with a like-minded church within 5 miles are dropped (except Davis, which stays as the Coalition “Needs a Church Planter” pin).
 
 ## Scoring method (transparent)
@@ -81,17 +81,7 @@
 - **Score parts:** pop 14 + distance 18 + growth 7.5 + vacuum 8 + Napa 2
 - **Notes:** Needs local intel on existing believers vs. greenfield evangelism. Nearest now Patterson Bible Church plant (~33 mi).
 
-### 6. Salinas — need_score **48.0**
-
-- **Population (est.):** 160,000
-- **Nearest like-minded:** Grace Church Monterey Bay (Seaside), 10.8 mi
-- **Like-minded within 40 mi:** 5
-- **Distance to Napa:** 119.5 mi
-- **Opportunity type:** B_evangelism_first
-- **Score parts:** pop 26 + distance 6 + growth 6.0 + vacuum 8 + Napa 2
-- **Notes:** Central Valley / larger city with sparse Coalition density; gospel opportunity + plant horizon. Nearest retargeted to Grace Church Monterey Bay (Seaside) ~10.7 mi (was Hollister ~18.4); +2 TMS-lane Peninsula churches 2026-09-17.
-
-### 7. Merced — need_score **45.5**
+### 6. Merced — need_score **45.5**
 
 - **Population (est.):** 90,000
 - **Nearest like-minded:** Faith Community Bible Church Winton (Winton), 8.7 mi
@@ -100,6 +90,16 @@
 - **Opportunity type:** B_evangelism_first
 - **Score parts:** pop 22 + distance 6 + growth 7.5 + vacuum 8 + Napa 2
 - **Notes:** Large population with weak like-minded coverage; expect evangelism and long-horizon plant.
+
+### 7. Salinas — need_score **44.0**
+
+- **Population (est.):** 160,000
+- **Nearest like-minded:** Grace Church Monterey Bay (Seaside), 10.8 mi
+- **Like-minded within 40 mi:** 6
+- **Distance to Napa:** 119.5 mi
+- **Opportunity type:** B_evangelism_first
+- **Score parts:** pop 26 + distance 6 + growth 6.0 + vacuum 4 + Napa 2
+- **Notes:** Central Valley / larger city with sparse Coalition density; gospel opportunity + plant horizon. Nearest retargeted to Grace Church Monterey Bay (Seaside) ~10.7 mi (was Hollister ~18.4); +2 TMS-lane Peninsula churches 2026-09-17.
 
 ### 8. South Lake Tahoe — need_score **34.5**
 
